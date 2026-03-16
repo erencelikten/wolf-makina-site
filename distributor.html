@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Distributor | Wolf Makina Global</title>
+    <meta name="description"
+        content="Join the Wolf Makina global network. High-margin industrial edge banding machines. German components, Turkish engineering.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Russo+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Using GSAP for slide animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <style>
+        /* Specific Styles for Distributor Page to feel like slides */
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+
+        .slide-section {
+            min-height: 90vh;
+            /* Almost full screen per section */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 4rem 2rem;
+            position: relative;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+        }
+
+        .slide-bg-text {
+            position: absolute;
+            font-family: 'Russo One', sans-serif;
+            font-size: 15vw;
+            color: rgba(255, 255, 255, 0.02);
+            z-index: 0;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+
+        .slide-content {
+            z-index: 2;
+            max-width: 1000px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .slide-title {
+            font-family: 'Russo One', sans-serif;
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            background: linear-gradient(135deg, #fff 0%, #aaa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .slide-subtitle {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            font-weight: 300;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .highlight-red {
+            color: var(--color-primary);
+            -webkit-text-fill-color: var(--color-primary);
+        }
+
+        /* Grid for cards */
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            width: 100%;
+            margin-top: 2rem;
+        }
+
+        .benefit-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            border-radius: 16px;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 0, 0, 0.3);
+        }
+
+        .benefit-icon {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 1.5rem;
+            color: var(--color-primary);
+        }
+
+        .benefit-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
+
+        .benefit-desc {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* Form styling */
+        .distributor-form-container {
+            background: #111;
+            padding: 3rem;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* Hero override */
+        .dist-hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/hero-sparks.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation (Same as Main) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index_en.html" class="nav-logo">
+                <img src="images/logo.png" alt="Wolf Makina" class="logo-img">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index_en.html#power">Back to Main Site</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#apply" class="btn-primary">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slide 1: The Hook -->
+    <section class="slide-section dist-hero">
+        <div class="slide-content">
+            <h1 class="slide-title">Don't Just Sell Machines.<br>Build an <span class="highlight-red">Empire.</span>
+            </h1>
+            <p class="slide-subtitle">Wolf Makina is selecting exclusive global distributors for 2026. High margins.
+                German components. Unmatched support.</p>
+            <a href="#opportunity" class="btn-primary large" style="margin-top: 2rem;">Discover the Opportunity</a>
+        </div>
+    </section>
+
+    <!-- Slide 2: The Logic (German/Turkish Hybrid) -->
+    <section class="slide-section" id="opportunity">
+        <div class="slide-bg-text">QUALITY</div>
+        <div class="slide-content">
+            <h2 class="slide-title">The "Wolf" Equation</h2>
+            <p class="slide-subtitle">How do we offer premium quality at competitive prices? Simple math.</p>
+
+            <div class="benefit-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">German Components</h3>
+                    <p class="benefit-desc">We don't compromise. Spindles, electrical infrastructure
+                        (Schneider/Siemens), and pneumatic systems are 100% European standard.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Turkish Engineering</h3>
+                    <p class="benefit-desc">Our manufacturing base in Turkey allows us to produce high-precision chassis
+                        and assembly at lower costs than EU rivals.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">High ROI for You</h3>
+                    <p class="benefit-desc">We protect your margins. Our dealers enjoy industry-leading profit potential
+                        per unit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: The Support -->
+    <section class="slide-section" style="background: linear-gradient(to bottom, #0a0a0a, #111);">
+        <div class="slide-bg-text">TRUST</div>
+        <div class="slide-content">
+            <h2 class="slide-title">You Are Never Alone.</h2>
+            <p class="slide-subtitle">We don't just ship boxes. We build networks.</p>
+
+            <div class="benefit-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="benefit-card">
+                    <h3 class="benefit-title">24/7 Technical Hotline</h3>
+                    <p class="benefit-desc">Your customers are our customers. Direct engineer-to-engineer support
+                        whenever you need it.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3 class="benefit-title">Spare Parts Guarantee</h3>
+                    <p class="benefit-desc">Critical parts shipped globally. We understand that downtime costs money.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Contact Form -->
+    <section class="slide-section" id="apply">
+        <div class="slide-content">
+            <h2 class="slide-title">Join the <span class="highlight-red">Wolf Pack.</span></h2>
+            <p class="slide-subtitle">Currently accepting applications for: <strong>Balkans, MENA, Russia,
+                    Europe.</strong></p>
+
+            <div class="distributor-form-container">
+                <form action="mailto:export@wolfmakina.com" method="POST" enctype="text/plain">
+                    <div class="form-group">
+                        <label class="form-label">Company Name</label>
+                        <input type="text" class="form-input" name="company_name" required
+                            placeholder="e.g. Global Machines Ltd.">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Contact Person</label>
+                        <input type="text" class="form-input" name="contact_person" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Target Region / Country</label>
+                        <input type="text" class="form-input" name="region" required placeholder="e.g. Italy & France">
+                    </div>
+                    <button type="submit" class="btn-primary large" style="width: 100%;">Submit Application</button>
+                    <p style="margin-top: 1rem; color: #666; font-size: 0.8rem;">Direct line: +90 546 867 70 06 (Mr.
+                        Cagatay Enes Kurt)</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Wolf Makina" class="footer-logo">
+                <span>WOLF MAKINA GLOBAL</span>
+            </div>
+            <p class="footer-copy">© 2025 Wolf Makina. Industrial Perfection.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Slide Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        const sections = document.querySelectorAll('.slide-section');
+
+        sections.forEach((section, index) => {
+            gsap.from(section.querySelector('.slide-content'), {
+                scrollTrigger: {
+                    trigger: section,
+                    start: "top 70%",
+                    toggleActions: "play none none reverse"
+                },
+                opacity: 0,
+                y: 50,
+                duration: 1,
+                ease: "power3.out"
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolf Makina | Endüstriyel Kenar Bantlama Makineleri</title>
+    <meta name="description"
+        content="Wolf Makina - Türkiye'nin lider kenar bantlama makineleri üreticisi. AGENA, VEGA, LUPUS ve ORION serisi ile mobilya endüstrisine güç katın.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Russo+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Preload Hero Image for Instant Load -->
+    <!-- Preload Hero Image for Instant Load -->
+    <link rel="preload" as="image" href="images/hero-sparks.jpg">
+    <!-- GSAP for Apple-like Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <!-- Minimal Premium Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="images/logo.png" alt="Wolf Makina" class="logo-img">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <button class="nav-close" id="navClose" aria-label="Kapat">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+                <a href="#power">Güç</a>
+                <a href="#models">Seriler</a>
+                <a href="#precision">Hassasiyet</a>
+                <a href="#edge-master">Edge Master</a>
+                <a href="https://www.tuncaykurtmakina.com/" target="_blank" rel="noopener">Wolf Makina 2. El</a>
+                <a href="#contact">İletişim</a>
+                <a href="index_en.html" class="lang-switch" style="opacity: 0.7; font-size: 0.9rem;">🇬🇧 EN</a>
+            </div>
+            <div class="nav-cta">
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menü">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <a href="#contact" class="nav-text-link">Teklif Al</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/905468677006?text=Merhaba%20Çağatay%20Bey%2C%20Wolf%20Makina%20hakkında%20bilgi%20almak%20istiyorum."
+        class="whatsapp-float" target="_blank" aria-label="WhatsApp ile İletişim">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- ===== HERO: CINEMATIC FULL-SCREEN ===== -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="images/hero-sparks.jpg" alt="Wolf Makina" class="hero-image">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="text-chrome">WOLF</span>
+                <span class="text-red">MAKİNA</span>
+            </h1>
+            <p class="hero-tagline">Endüstriyel Mükemmellik.</p>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Keşfet</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+
+
+    <!-- ===== POWER SECTION (PARALLAX 1 - BLUE) ===== -->
+    <section id="power" class="parallax-section" style="background-image: url('images/showcase-3.jpg');">
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content-box">
+            <span class="section-label">Performans</span>
+            <h2 class="power-title">Güç, <br>Detayda Saklı.</h2>
+            <div class="power-stats">
+                <div class="stat-item">
+                    <span class="stat-value">7.000m</span>
+                    <span class="stat-label">Günlük Bantlama Kapasitesi</span>
+                    <p class="stat-desc">Kesintisiz operasyon için tasarlandı.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">5.5cm</span>
+                    <span class="stat-label">Minimum Parça Genişliği</span>
+                    <p class="stat-desc">En dar parçalarda bile hassas işlem.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">20m/dk</span>
+                    <span class="stat-label">Maksimum Bant Hızı</span>
+                    <p class="stat-desc">Sınıfının en yüksek çalışma hızı.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">20 Dk</span>
+                    <span class="stat-label">Hızlı Isınma</span>
+                    <p class="stat-desc">Start-up süresini minimize eden teknoloji.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">6 Bar</span>
+                    <span class="stat-label">Hava Basıncı</span>
+                    <p class="stat-desc">Düşük tüketim, yüksek verimlilik.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">%100</span>
+                    <span class="stat-label">Yerli Yazılım</span>
+                    <p class="stat-desc">Türkçe arayüz ve kolay kullanım.</p>
+                </div>
+            </div>
+            <p class="power-description">
+                Wolf serisi, ağır sanayi koşullarında bile performans kaybı yaşamadan çalışmak üzere üretilmiştir.
+                Özel soğutma sistemleri ve titreşim önleyici şasi yapısı, 7/24 kesintisiz üretimi garanti eder.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== MODELS SHOWCASE ===== -->
+    <section id="models" class="models-section">
+        <!-- Common Specifications -->
+        <div class="common-specs">
+            <h3 class="common-specs-title">Tüm Modellerde Standart</h3>
+            <div class="common-specs-grid">
+                <div class="common-spec-item">
+                    <span class="spec-value">20 m/dk</span>
+                    <span class="spec-label">Günlük 7.000m PVC Kapasitesi</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">5.5 cm</span>
+                    <span class="spec-label">Dar Parça Özelliği</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">5 kg</span>
+                    <span class="spec-label">Motorlu Tutkallama Ünitesi</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">Alman</span>
+                    <span class="spec-label">Mil Kalitesi</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">Kase Şasi</span>
+                    <span class="spec-label">Sağlam Yapı</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <span class="section-label">Seriler</span>
+            <h2 class="section-title">Altı Güçlü Seri.<br>Her İhtiyaca Çözüm.</h2>
+            <p class="section-desc">Modellere tıklayarak detaylı teknik özellikleri görüntüleyin.</p>
+        </div>
+
+        <div class="models-grid">
+            <!-- AGENA-140 -->
+            <div class="model-card" data-model="agena">
+                <div class="model-badge">Kompakt</div>
+                <h3 class="model-name">AGENA-140</h3>
+                <p class="model-desc">Küçük alan, dev performans.</p>
+                <span class="model-speed">20 m/dk</span>
+                <div class="model-specs">
+                    <h4>Genel Özellikler — Kompakt, Sahada İş Bitiren Yapı</h4>
+                    <ul>
+                        <li><strong>Akıllı Kontrol Konsolu (Hareketli Pano)</strong> — Operatörün konumuna göre
+                            ayarlanır; kontrol kolaylaşır.</li>
+                        <li><strong>Kilitli Bilya Mekanizmalı PVC Baskı Ünitesi</strong> — Bantı hatta sabit tutar,
+                            kaçırmayı minimuma indirir.</li>
+                        <li>Kesim Destek Masası</li>
+                        <li>Makas Tablası</li>
+                        <li><strong>5 kg Motorlu Tutkallama Ünitesi</strong> — Her parçada homojen yapışma performansı.
+                        </li>
+                        <li><strong>Çanak İzleyici Diskli Alt-Üst Freze Ünitesi</strong> — Bant payını düzgün şekilde
+                            temizler.</li>
+                        <li><strong>Hızlı Ayar Polisaj Ünitesi</strong> — İş bitiminde temiz ve parlak yüzey.</li>
+                        <li><strong>Alman Üretimi Miller</strong> — Standart — Uzun ömür ve hassas hat stabilites.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- VEGA-150 -->
+            <div class="model-card featured" data-model="vega">
+                <div class="model-badge">En Popüler</div>
+                <h3 class="model-name">VEGA-150</h3>
+                <p class="model-desc">Sektörün referans noktası.</p>
+                <span class="model-speed">20 m/dk</span>
+                <div class="model-specs">
+                    <h4>Genel Özellikler — Seri Üretime Hazır</h4>
+                    <ul>
+                        <li><strong>Akıllı Kontrol Konsolu (Hareketli Pano)</strong></li>
+                        <li><strong>Dikey PVC Depolama Rafı</strong> — Bant ruloları düzenli ve güvenli şekilde
+                            saklanır; bant değişimi praktiktir.</li>
+                        <li>Kesim Destek Masası (Makas Tablası)</li>
+                        <li>5 kg Motorlu Tutkallama Ünitesi</li>
+                        <li><strong>Kilitli Bilya Mekanizmalı PVC Baskı Ünitesi</strong></li>
+                        <li>Çanak İzleyici Diskli Alt-Üst Freze Ünitesi</li>
+                        <li><strong>Çanak İzleyici Diskli Radius Kazıma Ünitesi</strong> — Birleşim izlerini alır,
+                            yüzeyi pürüzsüz yapar.</li>
+                        <li>Hızlı Ayar Polisaj Ünitesi</li>
+                        <li><strong>Alman Üretimi Miller</strong> — Standart</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- LUPUS-160 -->
+            <div class="model-card" data-model="lupus160">
+                <div class="model-badge">Profesyonel</div>
+                <h3 class="model-name">LUPUS-160</h3>
+                <p class="model-desc">Ağır sanayi için tasarlandı.</p>
+                <span class="model-speed">20 m/dk</span>
+                <div class="model-specs">
+                    <h4>Teknik Özellikler</h4>
+                    <ul>
+                        <li>Dikey PVC Depolama Sistemi (alan tasarrufu)</li>
+                        <li>Makas Tablası</li>
+                        <li>5 kg Yüksek Kapasite Motorlu Tutkallama Ünitesi</li>
+                        <li>PVC Baskı Ünitesi (opsiyonel pnömatik upgrade mevcut)</li>
+                        <li>Açılı Baş-Son Kesme Ünitesi (köşelere estetik radius efekti)</li>
+                        <li>Kontur İzleme Sistemli Alt-Üst Freze Ünitesi</li>
+                        <li>Kontur İzleme Diskli Radius Kazıma ile pürüzsüz bant yüzeyi</li>
+                        <li>Bağımsız Toz Emme Ünitesi</li>
+                        <li>Hassas Ayarlamalı Polisaj ile parlak parça yüzeyi</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- LUPUS-165 -->
+            <div class="model-card" data-model="lupus165">
+                <div class="model-badge">Profesyonel+</div>
+                <h3 class="model-name">LUPUS-165</h3>
+                <p class="model-desc">İleri seviye donanım.</p>
+                <span class="model-speed">20 m/dk</span>
+                <div class="model-specs">
+                    <h4>Genel Özellikler</h4>
+                    <ul>
+                        <li>Dikey PVC tablası</li>
+                        <li>Makas Tablası</li>
+                        <li>5 kg Motorlu Tutkallama Ünitesi</li>
+                        <li><strong>Geliştirilmiş Baskı Ünitesi</strong> — Kilitli bilya sistemi standart. İsteğe bağlı
+                            pnömatik baskı ile daha yüksek stabilite.</li>
+                        <li><strong>Açılı Baş-Son Kesme Ünitesi</strong> — Köşelerde yumuşak radius (pah) etkisi.</li>
+                        <li>Çanak İzleyici Diskli Alt-Üst Freze Ünitesi</li>
+                        <li>Çanak İzleyici Diskli Radius Kazıma Ünitesi</li>
+                        <li>Bağımsız Toz Emme Ünitesi</li>
+                        <li>Parlak Finiş Polisaj Ünitesi</li>
+                        <li><strong class="feature-highlight">Türkiye'de Tek — 4 kW Jumpingli Kanal Açma
+                                Ünitesi</strong> — Lamba kanalı dahil 4 farklı kanal açabilen yüksek torklu sistem.</li>
+                        <li><strong>Alman Üretimi Miller</strong> — Standart</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ORION-170 -->
+            <div class="model-card premium" data-model="orion170">
+                <div class="model-badge">Amiral Gemisi</div>
+                <h3 class="model-name">ORION-170</h3>
+                <p class="model-desc">Hızın yeni tanımı.</p>
+                <span class="model-speed">20 m/dk</span>
+                <div class="model-specs">
+                    <h4>Teknik Özellikler — Yüksek Performans, Endüstriyel Güven</h4>
+                    <ul>
+                        <li>Dikey PVC Depolama Sistemi</li>
+                        <li><strong>Kesintisiz Hareket Mekanizmalı Ön Frezeleme Ünitesi</strong> (Diamond bıçak) — Bant
+                            öncesi yüzeyi hazırlar; düzgün ve temiz hat. Bağımsız toz emmeli yapı.</li>
+                        <li>Makas Tablası</li>
+                        <li>Fotoselli İnfrared Ön Isıtıcı</li>
+                        <li>5 kg Motorlu Tutkallama Ünitesi</li>
+                        <li>Geliştirilmiş Baskı Ünitesi (opsiyonel pnömatik baskı seçeneği)</li>
+                        <li><strong>Otomatik Üst Baskı (18–44 mm)</strong> — Ölçü şaşmaz</li>
+                        <li>Açılı Baş-Son Kesme Ünitesi (köşelerde estetik radius etkisi)</li>
+                        <li>Kontur İzleme Diskli Alt-Üst Freze Ünitesi (altında entegre takım dolabı)</li>
+                        <li><strong>Bağımsız Çift Motorlu Toz Emme:</strong> Ön freze ve alt-üst freze için ayrı emiş
+                        </li>
+                        <li>Kontur İzleme Diskli Radius Kazıma Ünitesi</li>
+                        <li>Parlak Finiş Polisaj Ünitesi</li>
+                        <li><strong>Schneider Elektrik Altyapısı:</strong> Elektrik panosunun %90'ı Schneider</li>
+                        <li><strong>Alman Üretimi Miller</strong> — Standart</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ORION-175 -->
+            <div class="model-card premium" data-model="orion175">
+                <div class="model-badge">Maksimum Donanım</div>
+                <h3 class="model-name">ORION-175</h3>
+                <p class="model-desc">Sınırsız güç ve hassasiyet.</p>
+                <span class="model-speed">20 m/dk</span>
+                <div class="model-specs">
+                    <h4>Teknik Özellikler — Maksimum Donanım</h4>
+                    <ul>
+                        <li>Dikey PVC Depolama Sistemi</li>
+                        <li>Kesintisiz Hareket Mekanizmalı Ön Frezeleme Ünitesi (Diamond Bıçak, bağımsız toz emme +
+                            pürüzsüz yüzey)</li>
+                        <li>Makas Tablası</li>
+                        <li>Fotoselli İnfrared Ön Isıtıcı</li>
+                        <li>5 kg Motorlu Tutkallama Ünitesi</li>
+                        <li>Geliştirilmiş Baskı Ünitesi (isteğe bağlı pnömatik versiyon ile üst seviye stabilite)</li>
+                        <li><strong>Otomatik Üst Baskı (18–44 mm)</strong></li>
+                        <li>Açılı Baş-Son Kesme Ünitesi (köşelerde estetik radius etkisi)</li>
+                        <li>Kontur İzleme Diskli Alt-Üst Freze Ünitesi (bağımsız toz emme + entegre takım dolabı)</li>
+                        <li><strong>Bağımsız Çift Motorlu Toz Emme:</strong> Her ünitede optimum emiş — daha temiz iş
+                            ortamı</li>
+                        <li>Kontur İzleme Diskli Radius Kazıma Ünitesi</li>
+                        <li>Parlak Finiş Polisaj Ünitesi</li>
+                        <li><strong class="feature-highlight">TÜRKİYE'DE TEK — 4 kW Kesintisiz Hareket Kanal Açma
+                                Ünitesi:</strong> Lamba kanalı dahil 4 farklı kanal açabilen, yüksek torklu özel
+                            tasarım. Derin kanalda bile hız düşmez; kesim kalitesi stabil kalır.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATEMENT SECTION ===== -->
+    <section class="statement" id="why-wolf">
+        <div class="statement-content">
+
+            <h2 class="statement-title">Neden <span class="highlight">Wolf Makina?</span></h2>
+            <p class="statement-subtitle">
+                Wolf Makina, sadece makine üreten bir firma değil; üretimin kalbinde çalışan, sahadan beslenen bir
+                mühendislik markasıdır.
+                Bizim için her makine, atölyede başlayıp sahada kanıtlanan bir çözümdür.
+            </p>
+
+            <div class="why-grid">
+                <div class="why-item">
+                    <h3 class="why-title">Sahaya Göre Tasarım</h3>
+                    <p class="why-text">Makinelerimizi katalog için değil, yoğun üretim hatları için geliştiriyoruz. Zor
+                        malzemede dahi stabil performans.</p>
+                </div>
+                <div class="why-item">
+                    <h3 class="why-title">Gerçek Güç, Gerçek Sonuç</h3>
+                    <p class="why-text">Güçlü motorlar ve optimize edilmiş mekanik yapılar ile uzun vardiyalarda dahi
+                        performans kaybı yaşanmaz.</p>
+                </div>
+                <div class="why-item">
+                    <h3 class="why-title">Bakım Dostu</h3>
+                    <p class="why-text">Operatörü yoran değil, işini hızlandıran tasarım. Kolay ayar ve erişilebilir
+                        servis noktaları standarttır.</p>
+                </div>
+                <div class="why-item">
+                    <h3 class="why-title">Test Edilmeden Çıkmaz</h3>
+                    <p class="why-text">Her makine mekanik ve elektrik testlerinden geçer. Teslim edildiği gün sorunsuz
+                        çalışır.</p>
+                </div>
+                <div class="why-item full-width">
+                    <h3 class="why-title">Uzun Vadeli İş Ortaklığı</h3>
+                    <p class="why-text">Satışla bitmeyen dostluk. Servis, yedek parça ve teknik destekle üretiminizi
+                        asla durdurmuyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRECISION SECTION (PARALLAX 2 - RED/DARK) ===== -->
+    <section id="precision" class="parallax-section" style="background-image: url('images/showcase-1.jpg');">
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content-box">
+            <span class="section-label">Hassasiyet</span>
+            <h2 class="precision-title">Kusursuz Simetri.<br>Mutlak Kontrol.</h2>
+            <div class="precision-features">
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <!-- GEOMETRIC SHAPE / GEAR -->
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ffffff;">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h4>Alman Miller</h4>
+                    <p>Alman üretimi miller – ekstra kuvvetlendirilmiş, uzun ömürlü yapı.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <!-- LIGHTNING -->
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ffd700;">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <h4>Schneider Elektrik</h4>
+                    <p>Tüm kontaktör grubunda Schneider, otomasyon tarafında Siemens altyapısı; kritik noktalarda Alman
+                        menşeli mekanik bileşenler kullanıyoruz.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <!-- DIAMOND -->
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #00ffff;">
+                            <path d="M6 3h12l4 6-10 13L2 9z"></path>
+                        </svg>
+                    </div>
+                    <h4>Diamond Bıçaklar</h4>
+                    <p>Elmas kesici ile pürüzsüz yüzey hazırlığı.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ff0000;">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h4>Pnömatik Baskı</h4>
+                    <p>Homojen baskı kuvveti ile mükemmel yapışma.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ffffff;">
+                            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                            <line x1="12" y1="12" x2="12.01" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h4>Dokunmatik Panel</h4>
+                    <p>7-10 inç dokunmatik ekran seçenekleri ile tüm üniteleri tek noktadan yönetin.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #00ff00;">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                        </svg>
+                    </div>
+                    <h4>Otomatik Yağlama</h4>
+                    <p>Ray ve arabaların ömrünü uzatan sistem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDGE MASTER VIDEO SECTION ===== -->
+    <section id="edge-master" class="edge-master-section">
+        <video class="edge-master-video" autoplay muted loop playsinline>
+            <source src="edge-master-video.mp4" type="video/mp4">
+        </video>
+        <div class="edge-master-overlay"></div>
+        <div class="edge-master-content">
+            <span class="section-label">Opsiyonel Özellik</span>
+            <h2 class="edge-master-title">EDGE MASTER<br><span class="highlight-text">Türkiye'de İlk Dar Parça
+                    Sistemi</span></h2>
+
+            <div class="edge-master-grid">
+                <div class="edge-feature">
+                    <h3>Dar Parçada Kontrollü Besleme</h3>
+                    <p>Wolf Edge Master, dar parçayı makineye verirken oluşan riski kontrol altına almak için
+                        geliştirildi.</p>
+                    <ul class="edge-list">
+                        <li><strong>5,5 cm</strong> dar parça</li>
+                        <li><strong>10 cm</strong> kafa parçası</li>
+                    </ul>
+                    <p>Makineye hizalı, sabit ve stabil şekilde verilir.</p>
+                </div>
+
+                <div class="edge-feature">
+                    <h3>Pnömatik Sistem</h3>
+                    <p>Açılıp-kapanabilen, isteğe bağlı kullanım:</p>
+                    <ul class="edge-list">
+                        <li>İstendiğinde aktif edilir</li>
+                        <li>Tek tuşla devre dışı bırakılır</li>
+                        <li>Ek ayar yükü oluşturmaz</li>
+                    </ul>
+                </div>
+
+                <div class="edge-feature">
+                    <h3>Sonuç: Risk Değil, Standart İş</h3>
+                    <ul class="edge-list">
+                        <li>✓ Daha az fire</li>
+                        <li>✓ Daha az müdahale</li>
+                        <li>✓ Daha az hasar</li>
+                        <li>✓ Daha yüksek günlük metraj</li>
+                    </ul>
+                    <p class="edge-quote">Dar parça artık problem değil — Wolf'te standart kalite.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY WOLF ===== -->
+    <section class="why-section">
+        <div class="section-header">
+            <span class="section-label">Neden Wolf?</span>
+            <h2 class="section-title">30 Yıllık Deneyim.<br>Binlerce Mutlu Müşteri.</h2>
+            <p class="section-desc">
+                Sadece makine üretmiyoruz, iş ortağınız oluyoruz. Wolf Makina, satış sonrası teknik destek ve yedek
+                parça garantisiyle
+                üretiminizin asla durmamasını sağlar.
+            </p>
+        </div>
+        <div class="why-grid">
+            <div class="why-item">
+                <span class="why-number">01</span>
+                <h4>Türkiye'nin Öncüsü</h4>
+                <p>1992'den bu yana sektöre liderlik ediyoruz.</p>
+            </div>
+            <div class="why-item">
+                <span class="why-number">02</span>
+                <h4>Premium Kalite</h4>
+                <p>Schneider, Siemens, Alman mühendisliği.</p>
+            </div>
+            <div class="why-item">
+                <span class="why-number">03</span>
+                <h4>7/24 Destek</h4>
+                <p>Türkiye genelinde yaygın servis ağı.</p>
+            </div>
+            <div class="why-item">
+                <span class="why-number">04</span>
+                <h4>Ekonomik Parça</h4>
+                <p>Yerli üretim avantajı ile hızlı tedarik.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT CTA ===== -->
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <h2 class="contact-title">Sizin için<br>en uygun çözümü<br>birlikte bulalım.</h2>
+            <p class="contact-subtitle">Uzman ekibimiz işletmenizin ihtiyaçlarına en uygun makineyi belirlemenizde size
+                yardımcı olmak için hazır.</p>
+            <div class="contact-info">
+                <div style="text-align: center;">
+                    <p
+                        style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem; font-weight: 500;">
+                        Çağatay Enes Kurt</p>
+                    <a href="tel:+905468677006" class="contact-link">+90 546 867 70 06</a>
+                </div>
+                <a href="mailto:info@wolfmakina.com" class="contact-link">info@wolfmakina.com</a>
+            </div>
+            <a href="mailto:info@wolfmakina.com" class="btn-primary large">Teklif Talebi Gönder</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Wolf Makina" class="footer-logo">
+                <span>WOLF MAKİNA</span>
+            </div>
+            <div class="footer-links">
+                <a href="#power">Güç</a>
+                <a href="#models">Seriler</a>
+                <a href="#precision">Hassasiyet</a>
+                <a href="#edge-master">Edge Master</a>
+                <a href="#contact">İletişim</a>
+            </div>
+            <p class="footer-copy">© 2024 Tuncay Kurt Makina Plaza. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

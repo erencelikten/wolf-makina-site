@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolf Makina | Endüstriyel Kenar Bantlama Makineleri</title>
+    <meta name="description"
+        content="Wolf Makina - Türkiye'nin lider kenar bantlama makineleri üreticisi. AGENA, VEGA, LUPUS ve ORION serisi ile mobilya endüstrisine güç katın.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Russo+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Preload Hero Image for Instant Load -->
+    <!-- Preload Hero Image for Instant Load -->
+    <link rel="preload" as="image" href="images/hero-sparks.jpg">
+    <!-- GSAP for Apple-like Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <!-- Minimal Premium Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index_en.html" class="nav-logo">
+                <img src="images/logo.png" alt="Wolf Makina" class="logo-img">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <button class="nav-close" id="navClose" aria-label="Close">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+                <a href="#power">Performance</a>
+                <a href="#models">Series</a>
+                <a href="#precision">Precision</a>
+                <a href="#edge-master">Edge Master</a>
+                <a href="distributor.html" class="distributor-link"
+                    style="color: var(--color-primary); font-weight: 600;">Become a Distributor</a>
+                <a href="#contact">Contact</a>
+                <a href="index.html" class="lang-switch" style="opacity: 0.7; font-size: 0.9rem;">🇹🇷 TR</a>
+            </div>
+            <div class="nav-cta">
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <a href="#contact" class="nav-text-link">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/905468677006?text=Merhaba%20Çağatay%20Bey%2C%20Wolf%20Makina%20hakkında%20bilgi%20almak%20istiyorum."
+        class="whatsapp-float" target="_blank" aria-label="WhatsApp ile İletişim">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- ===== HERO: CINEMATIC FULL-SCREEN ===== -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="images/hero-sparks.jpg" alt="Wolf Makina" class="hero-image">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="text-chrome">WOLF</span>
+                <span class="text-red">MAKINA</span>
+            </h1>
+            <p class="hero-tagline">Industrial Perfection.</p>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Discover</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+
+
+    <!-- ===== POWER SECTION (PARALLAX 1 - BLUE) ===== -->
+    <section id="power" class="parallax-section" style="background-image: url('images/showcase-3.jpg');">
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content-box">
+            <span class="section-label">Performance</span>
+            <h2 class="power-title">Power, <br>Hidden in Details.</h2>
+            <div class="power-stats">
+                <div class="stat-item">
+                    <span class="stat-value">7.000m</span>
+                    <span class="stat-label">Daily Banding Capacity</span>
+                    <p class="stat-desc">Engineered for continuous operation.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">5.5cm</span>
+                    <span class="stat-label">Min. Part Width</span>
+                    <p class="stat-desc">Precision processing even on narrowest parts.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">20m/min</span>
+                    <span class="stat-label">Max Banding Speed</span>
+                    <p class="stat-desc">High-speed operational efficiency.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">20 Min</span>
+                    <span class="stat-label">Rapid Heating</span>
+                    <p class="stat-desc">Technology that minimizes start-up time.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">6 Bar</span>
+                    <span class="stat-label">Air Pressure</span>
+                    <p class="stat-desc">Low consumption, high efficiency.</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">100%</span>
+                    <span class="stat-label">Native Software</span>
+                    <p class="stat-desc">User-friendly interface.</p>
+                </div>
+            </div>
+            <p class="power-description">
+                The Wolf series is built to operate without performance loss even under heavy industrial conditions.
+                Special cooling systems and vibration-damping chassis structure guarantee 24/7 uninterrupted production.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== MODELS SHOWCASE ===== -->
+    <section id="models" class="models-section">
+        <!-- Common Specifications -->
+        <div class="common-specs">
+            <h3 class="common-specs-title">Standard on All Models</h3>
+            <div class="common-specs-grid">
+                <div class="common-spec-item">
+                    <span class="spec-value">20 m/min</span>
+                    <span class="spec-label">Daily 7.000m PVC Capacity</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">5.5 cm</span>
+                    <span class="spec-label">Narrow Part Feature</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">5 kg</span>
+                    <span class="spec-label">Motorized Gluing Unit</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">German</span>
+                    <span class="spec-label">Spindle Quality</span>
+                </div>
+                <div class="common-spec-item">
+                    <span class="spec-value">Bowl Chassis</span>
+                    <span class="spec-label">Robust Structure</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <span class="section-label">Series</span>
+            <h2 class="section-title">Six Powerful Series.<br>Solution for Every Need.</h2>
+            <p class="section-desc">Click on models to view detailed technical specifications.</p>
+        </div>
+
+        <div class="models-grid">
+            <!-- AGENA-140 -->
+            <div class="model-card" data-model="agena">
+                <div class="model-badge">Compact</div>
+                <h3 class="model-name">AGENA-140</h3>
+                <p class="model-desc">Small space, giant performance.</p>
+                <span class="model-speed">20 m/min</span>
+                <div class="model-specs">
+                    <h4>General Specs — Compact, Field-Proven Structure</h4>
+                    <ul>
+                        <li><strong>Smart Control Console (Mobile Panel)</strong> — Adjusts to operator position;
+                            simplifies control.</li>
+                        <li><strong>Ball-Lock Pressure Unit</strong> — Keeps band stable on the line, minimizes
+                            slippage.</li>
+                        <li>Cutting Support Table</li>
+                        <li>Scissor Table</li>
+                        <li><strong>5 kg Motorized Gluing Unit</strong> — Homogeneous adhesion performance on every
+                            part.</li>
+                        <li><strong>Top-Bottom Trimming Unit with Disc Tracker</strong> — Cleanly trims excess banding.
+                        </li>
+                        <li><strong>Quick Adjust Buffing Unit</strong> — Clean and shiny surface finish.</li>
+                        <li><strong>German Made Spindles</strong> — Standard — Long life and precise line stability.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- VEGA-150 -->
+            <div class="model-card featured" data-model="vega">
+                <div class="model-badge">Most Popular</div>
+                <h3 class="model-name">VEGA-150</h3>
+                <p class="model-desc">The industry reference point.</p>
+                <span class="model-speed">20 m/min</span>
+                <div class="model-specs">
+                    <h4>General Specs — Ready for Mass Production</h4>
+                    <ul>
+                        <li><strong>Smart Control Console (Mobile Panel)</strong></li>
+                        <li><strong>Vertical PVC Storage Rack</strong> — Organized and safe storage for band rolls;
+                            practical changeover.</li>
+                        <li>Cutting Support Table (Scissor Table)</li>
+                        <li>5 kg Motorized Gluing Unit</li>
+                        <li><strong>Ball-Lock Pressure Unit</strong></li>
+                        <li>Top-Bottom Trimming Unit with Disc Tracker</li>
+                        <li><strong>Radius Scraping Unit with Disc Tracker</strong> — Removes joint marks, smoothes the
+                            surface.</li>
+                        <li>Quick Adjust Buffing Unit</li>
+                        <li><strong>German Made Spindles</strong> — Standard</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- LUPUS-160 -->
+            <div class="model-card" data-model="lupus160">
+                <div class="model-badge">Professional</div>
+                <h3 class="model-name">LUPUS-160</h3>
+                <p class="model-desc">Designed for heavy industry.</p>
+                <span class="model-speed">20 m/min</span>
+                <div class="model-specs">
+                    <h4>Technical Specs</h4>
+                    <ul>
+                        <li>Vertical PVC Storage System (space saving)</li>
+                        <li>Scissor Table</li>
+                        <li>5 kg High Capacity Motorized Gluing Unit</li>
+                        <li>PVC Pressure Unit (optional pneumatic upgrade available)</li>
+                        <li>Angled End-Cutting Unit (aesthetic radius effect on corners)</li>
+                        <li>Top-Bottom Trimming Unit with Contour Tracking</li>
+                        <li>Radius Scraping with Contour Tracking Disc for smooth band surface</li>
+                        <li>Independent Dust Extraction Unit</li>
+                        <li>Precision Buffing for glossy part surface</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- LUPUS-165 -->
+            <div class="model-card" data-model="lupus165">
+                <div class="model-badge">Professional+</div>
+                <h3 class="model-name">LUPUS-165</h3>
+                <p class="model-desc">Advanced hardware.</p>
+                <span class="model-speed">20 m/min</span>
+                <div class="model-specs">
+                    <h4>General Specs</h4>
+                    <ul>
+                        <li>Vertical PVC table</li>
+                        <li>Scissor Table</li>
+                        <li>5 kg Motorized Gluing Unit</li>
+                        <li><strong>Enhanced Pressure Unit</strong> — Ball-lock system standard. Optional pneumatic
+                            pressure for higher stability.</li>
+                        <li><strong>Angled End-Cutting Unit</strong> — Soft radius (chamfer) effect on corners.</li>
+                        <li>Top-Bottom Trimming Unit with Disc Tracker</li>
+                        <li>Radius Scraping Unit with Disc Tracker</li>
+                        <li>Independent Dust Extraction Unit</li>
+                        <li>Gloss Finish Buffing Unit</li>
+                        <li><strong class="feature-highlight">Exclusive in Turkey — 4 kW Jumping Grooving Unit</strong>
+                            — High-torque system capable of opening 4 different channels including back panel groove.
+                        </li>
+                        <li><strong>German Made Spindles</strong> — Standard</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ORION-170 -->
+            <div class="model-card premium" data-model="orion170">
+                <div class="model-badge">Flagship</div>
+                <h3 class="model-name">ORION-170</h3>
+                <p class="model-desc">New definition of speed.</p>
+                <span class="model-speed">20 m/min</span>
+                <div class="model-specs">
+                    <h4>Technical Specs — High Performance, Industrial Trust</h4>
+                    <ul>
+                        <li>Vertical PVC Storage System</li>
+                        <li><strong>Continuous Motion Pre-Milling Unit</strong> (Diamond blade) — Prepares surface
+                            before banding; clean and straight line. Structure with independent dust extraction.</li>
+                        <li>Scissor Table</li>
+                        <li>Photocell Infrared Pre-Heater</li>
+                        <li>5 kg Motorized Gluing Unit</li>
+                        <li>Enhanced Pressure Unit (optional pneumatic pressure available)</li>
+                        <li><strong>Automatic Top Pressure (18–44 mm)</strong> — Exact measurement</li>
+                        <li>Angled End-Cutting Unit (aesthetic radius effect on corners)</li>
+                        <li>Top-Bottom Trimming Unit with Disc Tracker (integrated tool cabinet underneath)</li>
+                        <li><strong>Independent Dual Motor Dust Extraction:</strong> Separate suction for pre-milling
+                            and trimming</li>
+                        <li>Radius Scraping Unit with Disc Tracker</li>
+                        <li>Gloss Finish Buffing Unit</li>
+                        <li><strong>Schneider Electric Infrastructure:</strong> 90% of electric panel is Schneider</li>
+                        <li><strong>German Made Spindles</strong> — Standard</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ORION-175 -->
+            <div class="model-card premium" data-model="orion175">
+                <div class="model-badge">Maximum Hardware</div>
+                <h3 class="model-name">ORION-175</h3>
+                <p class="model-desc">Unlimited power and precision.</p>
+                <span class="model-speed">20 m/min</span>
+                <div class="model-specs">
+                    <h4>Technical Specs — Maximum Hardware</h4>
+                    <ul>
+                        <li>Vertical PVC Storage System</li>
+                        <li>Continuous Motion Pre-Milling Unit (Diamond Blade, independent dust extraction + smooth
+                            surface)</li>
+                        <li>Scissor Table</li>
+                        <li>Photocell Infrared Pre-Heater</li>
+                        <li>5 kg Motorized Gluing Unit</li>
+                        <li>Enhanced Pressure Unit (pneumatic version optional for top-level stability)</li>
+                        <li><strong>Automatic Top Pressure (18–44 mm)</strong></li>
+                        <li>Angled End-Cutting Unit (aesthetic radius effect on corners)</li>
+                        <li>Top-Bottom Trimming Unit with Disc Tracker (independent dust extraction + integrated tool
+                            cabinet)</li>
+                        <li><strong>Independent Dual Motor Dust Extraction:</strong> Optimum suction at every unit —
+                            cleaner work environment</li>
+                        <li>Radius Scraping Unit with Disc Tracker</li>
+                        <li>Gloss Finish Buffing Unit</li>
+                        <li><strong class="feature-highlight">EXCLUSIVE IN TURKEY — 4 kW Continuous Motion Grooving
+                                Unit:</strong> High-torque special design capable of opening 4 different channels
+                            including back panel groove. Speed does not drop even in deep grooves; cutting quality
+                            remains stable.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATEMENT SECTION ===== -->
+    <section class="statement" id="why-wolf">
+        <div class="statement-content">
+
+            <h2 class="statement-title">Why <span class="highlight">Wolf Makina?</span></h2>
+            <p class="statement-subtitle">
+                Wolf Makina is not just a machine manufacturer; it is an engineering brand that works at the heart of
+                production, fed by the field.
+                For us, every machine is a solution that starts in the workshop and is proven in the factory.
+            </p>
+
+            <div class="why-grid">
+                <div class="why-item">
+                    <h3 class="why-title">Field-Oriented Design</h3>
+                    <p class="why-text">We develop our machines not for the catalog, but for intense production lines.
+                        Stable performance even on difficult materials.</p>
+                </div>
+                <div class="why-item">
+                    <h3 class="why-title">Real Power, Real Results</h3>
+                    <p class="why-text">With powerful motors and optimized mechanical structures, no performance loss
+                        even in long shifts.</p>
+                </div>
+                <div class="why-item">
+                    <h3 class="why-title">Maintenance Friendly</h3>
+                    <p class="why-text">Design that accelerates the operator's work, not tires them. Easy adjustment and
+                        accessible service points are standard.</p>
+                </div>
+                <div class="why-item">
+                    <h3 class="why-title">Tested for Perfection</h3>
+                    <p class="why-text">Every machine undergoes mechanical and electrical tests. It works smoothly the
+                        day it is delivered.</p>
+                </div>
+                <div class="why-item full-width">
+                    <h3 class="why-title">Long-Term Partnership</h3>
+                    <p class="why-text">Friendship that does not end with sales. We never stop your production with
+                        service, spare parts, and technical support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRECISION SECTION (PARALLAX 2 - RED/DARK) ===== -->
+    <section id="precision" class="parallax-section" style="background-image: url('images/showcase-1.jpg');">
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content-box">
+            <span class="section-label">Precision</span>
+            <h2 class="precision-title">Flawless Symmetry.<br>Absolute Control.</h2>
+            <div class="precision-features">
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <!-- GEOMETRIC SHAPE / GEAR -->
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ffffff;">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h4>German Spindles</h4>
+                    <p>German-made spindles – extra reinforced, long-lasting structure.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <!-- LIGHTNING -->
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ffd700;">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <h4>Schneider Electric</h4>
+                    <p>Schneider for all contactor groups, Siemens infrastructure for automation; German-origin
+                        mechanical components at critical points.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <!-- DIAMOND -->
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #00ffff;">
+                            <path d="M6 3h12l4 6-10 13L2 9z"></path>
+                        </svg>
+                    </div>
+                    <h4>Diamond Blades</h4>
+                    <p>Smooth surface preparation with diamond cutter.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ff0000;">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h4>Pneumatic Pressure</h4>
+                    <p>Perfect adhesion with homogeneous pressure force.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #ffffff;">
+                            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                            <line x1="12" y1="12" x2="12.01" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h4>Touch Panel</h4>
+                    <p>Manage all units from a single point with 7-10 inch touch screen options.</p>
+                </div>
+                <div class="precision-item">
+                    <div class="precision-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #00ff00;">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                        </svg>
+                    </div>
+                    <h4>Automatic Lubrication</h4>
+                    <p>System that extends the life of rails and carriages.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDGE MASTER VIDEO SECTION ===== -->
+    <section id="edge-master" class="edge-master-section">
+        <video class="edge-master-video" autoplay muted loop playsinline>
+            <source src="edge-master-video.mp4" type="video/mp4">
+        </video>
+        <div class="edge-master-overlay"></div>
+        <div class="edge-master-content">
+            <span class="section-label">Optional Feature</span>
+            <h2 class="edge-master-title">EDGE MASTER<br><span class="highlight-text">Turkey's First Narrow Part
+                    System</span></h2>
+
+            <div class="edge-master-grid">
+                <div class="edge-feature">
+                    <h3>Controlled Feeding in Narrow Part</h3>
+                    <p>Wolf Edge Master was developed to control the risk when feeding narrow parts into the machine.
+                    </p>
+                    <ul class="edge-list">
+                        <li><strong>5,5 cm</strong> narrow part</li>
+                        <li><strong>10 cm</strong> head part</li>
+                    </ul>
+                    <p>Aligned, fixed, and stable feeding into the machine.</p>
+                </div>
+
+                <div class="edge-feature">
+                    <h3>Pneumatic System</h3>
+                    <p>Open-close, optional use:</p>
+                    <ul class="edge-list">
+                        <li>Activated when requested</li>
+                        <li>Deactivated with a single button</li>
+                        <li>Creates no extra setup load</li>
+                    </ul>
+                </div>
+
+                <div class="edge-feature">
+                    <h3>Result: Not Risk, Standard Work</h3>
+                    <ul class="edge-list">
+                        <li>✓ Less Waste</li>
+                        <li>✓ Less Intervention</li>
+                        <li>✓ Less Damage</li>
+                        <li>✓ Higher Daily Meterage</li>
+                    </ul>
+                    <p class="edge-quote">Narrow part is no longer a problem — Standard quality at Wolf.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY WOLF ===== -->
+    <section class="why-section">
+        <div class="section-header">
+            <span class="section-label">Why Choose Wolf?</span>
+            <h2 class="section-title">30 Years of Experience.<br>Thousands of Happy Customers.</h2>
+            <p class="section-desc">
+                We don't just produce machines, we become your business partner. Wolf Makina ensures your production
+                never stops with after-sales technical support and spare parts guarantee.
+            </p>
+        </div>
+        <div class="why-grid">
+            <div class="why-item">
+                <span class="why-number">01</span>
+                <h4>Leader of Turkey</h4>
+                <p>Leading the industry since 1992.</p>
+            </div>
+            <div class="why-item">
+                <span class="why-number">02</span>
+                <h4>Premium Quality</h4>
+                <p>Schneider, Siemens, German engineering.</p>
+            </div>
+            <div class="why-item">
+                <span class="why-number">03</span>
+                <h4>24/7 Support</h4>
+                <p>Extensive service network worldwide.</p>
+            </div>
+            <div class="why-item">
+                <span class="why-number">04</span>
+                <h4>Economic Parts</h4>
+                <p>Fast supply with domestic production advantage.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT CTA ===== -->
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <h2 class="contact-title">Let's find the<br>best solution<br>for you.</h2>
+            <p class="contact-subtitle">Our expert team is ready to help you determine the most suitable machine for
+                your business needs.</p>
+            <div class="contact-info">
+                <div style="text-align: center;">
+                    <p
+                        style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem; font-weight: 500;">
+                        Çağatay Enes Kurt</p>
+                    <a href="tel:+905468677006" class="contact-link">+90 546 867 70 06</a>
+                </div>
+                <a href="mailto:export@wolfmakina.com" class="contact-link">export@wolfmakina.com</a>
+            </div>
+            <a href="mailto:export@wolfmakina.com" class="btn-primary large">Request a Quote</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Wolf Makina" class="footer-logo">
+                <span>WOLF MAKINA</span>
+            </div>
+            <div class="footer-links">
+                <a href="#power">Power</a>
+                <a href="#models">Series</a>
+                <a href="#precision">Precision</a>
+                <a href="#edge-master">Edge Master</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p class="footer-copy">© 2024 Tuncay Kurt Makina Plaza. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
